@@ -22,7 +22,7 @@ export default defineConfig([
         sourceType: 'module',
       },
     },
-        rules: {
+           rules: {
       ...js.configs.recommended.rules,
       ...react.configs.recommended.rules,
       ...react.configs['jsx-runtime'].rules,
@@ -35,5 +35,6 @@ export default defineConfig([
       'react/prop-types': 'off', 
       'react/no-unescaped-entities': 'off', 
     },
+
   },
 ])
